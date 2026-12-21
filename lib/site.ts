@@ -2,8 +2,8 @@ export const site = {
   name: "Mazin Emad",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mazin-emad.vercel.app",
   email: "mazin0emd@gmail.com",
-  twitter: "https://x.com/MazinEmad685945",
-  twitterHandle: "@MazinEmad685945",
+  twitter: "https://x.com/mazinemad02",
+  twitterHandle: "@mazinemad02",
   linkedin: "https://www.linkedin.com/in/mazin0emd",
   github: "https://github.com/Mazin-emad",
   /** Bump when page content meaningfully changes; feeds the sitemap `lastmod` (never "now"). */

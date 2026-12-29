@@ -27,7 +27,7 @@ Live (test): https://web-production-21b5bf08.up.railway.app (Railway) | real: al
 - NOT visible from outside (must ask the owner): backend language/framework, DB, scoring engine, report/PDF generation, admin dashboard scope, roles, security, deployment pipeline.
 
 ## Owner-supplied facts (2026-11-06)
-- Dar Al-Ruya: Laravel (owner wrote "Laravel 20"; version unconfirmed, do not publish a version), PHP, SQL, Artisan. PDF generation. Admin panel controls everything incl. a CMS. ~12,000-16,000 active users. Built: landing page, course management, auth, PDF generation.
+- Dar Al-Ruya: Laravel (owner wrote "Laravel 20"; version unconfirmed, do not publish a version), PHP, SQL, Artisan. PDF generation. Admin panel controls everything incl. a CMS. 30,000+ active users (owner, Dec 2026). Built: landing page, course management, auth, PDF generation.
 - Elkhalily: owner says performance improved a lot (numbers to be validated), full RTL, SEO improved ~60% vs the old site, still improving over 2 months.
 - Missing images -> use placeholders.
 

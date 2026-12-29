@@ -7,7 +7,7 @@ export function Hero() {
   const t = useTranslations("hero");
 
   const stats = [
-    { v: "12K+", l: t("stat1") },
+    { v: "30K+", l: t("stat1") },
     { v: "20+", l: t("stat2") },
     { v: "4", l: t("stat3") },
   ];

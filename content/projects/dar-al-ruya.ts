@@ -9,8 +9,8 @@ export const darAlRuya: Project = {
   hue: "#2f6bff",
   title: { en: "Dar Al-Ruya", ar: "دار الرؤى" },
   tagline: {
-    en: "A full-stack training and assessment platform used by 12K–16K active users.",
-    ar: "منصة تدريب وتقييم متكاملة، يعتمد عليها ما بين 12 و16 ألف مستخدم نشط.",
+    en: "A full-stack training and assessment platform used by 30K+ active users.",
+    ar: "منصة تدريب وتقييم متكاملة، يعتمد عليها أكثر من 30 ألف مستخدم نشط.",
   },
   kind: { en: "Training & assessment platform", ar: "منصة تدريب وتقييم" },
   role: { en: "Full-Stack Developer", ar: "مطوّر Full-Stack" },
@@ -21,11 +21,11 @@ export const darAlRuya: Project = {
   overview: {
     en: [
       "Dar Al-Ruya is a training center in Riyadh offering courses, professional-certification preparation and psychometric assessments. This project brings the public website, the course catalog and trainee accounts onto a single platform that works in Arabic first.",
-      "I'm building it end to end — the Laravel backend, the SQL data model, authentication, PDF generation and the admin panel — and it is still in active development. Today it serves roughly 12,000 to 16,000 active users.",
+      "I'm building it end to end — the Laravel backend, the SQL data model, authentication, PDF generation and the admin panel — and it is still in active development. Today it serves more than 30,000 active users.",
     ],
     ar: [
       "دار الرؤى مركز تدريب في الرياض، يقدّم دورات وتحضيرًا للشهادات المهنية ومقاييس نفسية. جمعتُ في هذا المشروع الموقع التعريفي وكتالوج الدورات وحسابات المتدربين في منصة واحدة، عربية في أصلها لا في ترجمتها.",
-      "أبني المنصة بنفسي من الألف إلى الياء: خادم Laravel، وقاعدة بيانات SQL، وتسجيل الدخول، وملفات PDF جاهزة، ولوحة التحكم. والعمل عليها مستمر حتى اليوم، وهي تخدم الآن ما بين 12 و16 ألف مستخدم نشط.",
+      "أبني المنصة بنفسي من الألف إلى الياء: خادم Laravel، وقاعدة بيانات SQL، وتسجيل الدخول، وملفات PDF جاهزة، ولوحة التحكم. والعمل عليها مستمر حتى اليوم، وهي تخدم الآن أكثر من 30 ألف مستخدم نشط.",
     ],
   },
   highlights: {
@@ -75,7 +75,7 @@ export const darAlRuya: Project = {
     ],
   },
   stats: [
-    { value: "12K–16K", label: { en: "active users", ar: "مستخدم نشط" } },
+    { value: "30K+", label: { en: "active users", ar: "مستخدم نشط" } },
     { value: "20+", label: { en: "courses managed", ar: "دورة تُدار" } },
     { value: "3", label: { en: "assessments hosted", ar: "اختبارات مستضافة" } },
     { value: "100%", label: { en: "Arabic / RTL", ar: "عربي بالكامل" } },

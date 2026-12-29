@@ -4,7 +4,7 @@ Visitors must never be told these are test domains; the real .com domains replac
 Screenshots live in `public/projects/{elkhalily,alruaa}/` (webp; `-desktop` 1440w, `-mobile` 780w).
 
 ## Elkhalily Tools (الخليلي للمعدات) - FRONTEND focus
-Live (test): https://elkhalily.vercel.app | real: elkhalily.com. Finished Nov 2026.
+Live (test): https://elkhalily.io | real: elkhalily.com. Finished Nov 2026.
 - Arabic-first RTL e-commerce store for tools, Egypt. Authorized distributor of 28 brands (Bosch, Total, Ingco, Ronix, Crown, HiKOKI...).
 - Next.js App Router (RSC prefetch, Turbopack build), on Vercel. Talks to a REST backend proxied at `/backend/api/*`
   (Categories/navigation, Products/search with brand/price/stock/sort/paging, Products/{id}/availability, Reviews/product/{id}(+summary), contact, settings/social-links, auth/external/providers).
@@ -16,7 +16,7 @@ Live (test): https://elkhalily.vercel.app | real: elkhalily.com. Finished Nov 20
 - Data caveat: the test store still has placeholder products ("test55", "Smoke Bundle", Bosch drill with "Short desc here"); use real products (Total THKTHP21476 etc.) in shots.
 
 ## Dar Al-Ruya Training (دار الرؤى للتدريب) - FULL-STACK focus (still in progress)
-Live (test): https://examinations-department-h-production.up.railway.app (Railway) | real: alruaa.com.
+Live (test): https://web-production-21b5bf08.up.railway.app (Railway) | real: alruaa.com.
 - Saudi (Riyadh) training center: courses, professional-certification mock exams, psychometric assessments. Arabic RTL.
 - Public site: home with 8-segment Life Wheel, perception styles, 7PK pentagon, "quick challenge" pattern puzzle, services, accreditations (National E-Learning Center, TVTC, Paul Scheele Institute, IBTA, PECB, Certiport), ~13 testimonials, partners (stc, Aramco, Al Rajhi, ANB, ministries, HRDF).
 - Courses page: 20+ courses, search, cards with date/time/duration/hours, accreditation number, online badge, free/paid, register CTA (e.g. PMP 35h, CBP 25h).

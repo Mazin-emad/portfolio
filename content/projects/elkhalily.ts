@@ -194,7 +194,7 @@ export const elkhalily: Project = {
     "SEO",
   ],
   links: {
-    live: "https://elkhalily.vercel.app",
+    live: "https://elkhalily.io",
     sourceNote: { en: "Private repository", ar: "مستودع خاص" },
   },
   cover: `${p}/hero-desktop.webp`,

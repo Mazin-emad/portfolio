@@ -82,7 +82,7 @@ export const darAlRuya: Project = {
   ],
   stack: ["Laravel", "PHP", "SQL", "Artisan", "PDF generation", "Admin / CMS", "RTL", "Railway"],
   links: {
-    live: "https://examinations-department-h-production.up.railway.app",
+    live: "https://web-production-21b5bf08.up.railway.app",
   },
   cover: `${p}/life-wheel-desktop.webp`,
   shots: [

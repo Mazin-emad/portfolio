@@ -7,7 +7,7 @@ export const ids = {
   website: `${site.url}/#website`,
 };
 
-export const portraitUrl = `${site.url}/portrait/mazin-cutout.webp`;
+export const portraitUrl = `${site.url}/portrait/mazin-emad.webp`;
 const arabicName = "مازن عماد";
 
 const knowsAbout = [
@@ -46,7 +46,7 @@ export function siteGraph(locale: string) {
         alternateName: arabicName,
         url: urlFor(locale),
         mainEntityOfPage: site.url,
-        image: { "@type": "ImageObject", url: portraitUrl, width: 640, height: 800 },
+        image: { "@type": "ImageObject", url: portraitUrl, width: 960, height: 1200 },
         jobTitle: locale === "ar" ? "مهندس برمجيات" : "Software Engineer",
         description:
           locale === "ar"

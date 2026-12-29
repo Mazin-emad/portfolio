@@ -109,7 +109,7 @@ export function PortraitStage() {
           style={{ "--d": "0.1s", "--rise-y": "28px" } as React.CSSProperties}
         >
           <Image
-            src="/portrait/mazin-cutout.webp"
+            src="/portrait/mazin-emad.webp"
             alt={t("portraitAlt")}
             fill
             priority
